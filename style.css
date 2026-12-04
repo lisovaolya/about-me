@@ -1,0 +1,105 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    /* Світліший, веселий градієнт */
+    background: linear-gradient(135deg, #a5b4fc 0%, #e9d5ff 100%);
+    color: #1e293b;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.card {
+    background-color: #ffffff;
+    max-width: 600px;
+    width: 100%;
+    padding: 40px;
+    border-radius: 24px;
+    /* М'яка тінь */
+    box-shadow: 0 15px 35px rgba(124, 58, 237, 0.1);
+    text-align: center;
+}
+
+.avatar {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    /* Бордюр в тон фону */
+    border: 4px solid #ffffff;
+    margin-bottom: 16px;
+    object-fit: cover;
+    /* Невелика тінь для аватара */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+h1 {
+    font-size: 2.2rem;
+    color: #1e293b;
+    margin-bottom: 8px;
+}
+
+h3 {
+    font-size: 1.15rem;
+    font-weight: 600;
+    /* Яскравий акцентний колір */
+    color: #7c3aed;
+    background-color: #f5f3ff;
+    display: inline-block;
+    padding: 8px 20px;
+    border-radius: 50px;
+    margin-bottom: 24px;
+}
+
+p {
+    font-size: 1.05rem;
+    line-height: 1.7;
+    color: #334155;
+    margin-bottom: 32px;
+    text-align: left;
+}
+
+.links-block {
+    background-color: #f8fafc;
+    padding: 24px 28px;
+    border-radius: 18px;
+    text-align: left;
+    border: 1px solid #e0e7ff;
+}
+
+.links-block h4 {
+    font-size: 1.1rem;
+    color: #0f172a;
+    margin-bottom: 16px;
+}
+
+ul {
+    list-style-position: inside;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+li {
+    font-size: 1rem;
+    color: #475569;
+    line-height: 1.6;
+}
+
+a {
+    color: #6d28d9;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+a:hover {
+    color: #a78bfa;
+    text-decoration: underline;
+}
